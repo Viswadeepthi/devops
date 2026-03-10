@@ -1,0 +1,30 @@
+/* 1. Element Selector: Styles all <body> tags */
+body {
+  background-color: #f4f4f9;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* 2. Element Selector: Styles all <h1> headings */
+h1 {
+  color: #2c3e50;
+  text-align: center;
+  font-size: 2.5rem;
+}
+
+/* 3. Class Selector: Styles any element with class="btn" */
+.btn {
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* 4. Pseudo-class: Changes the button color when hovered over */
+.btn:hover {
+  background-color: #2980b9;
+}
